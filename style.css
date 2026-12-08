@@ -117,3 +117,11 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.6vw,2.6rem)
   .hero-actions .btn{flex:1;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* product photos: fixed crop, gentle zoom on hover, not clickable */
+.card{overflow:hidden}
+.card-img{margin:-20px -20px 10px;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease,filter .5s ease;pointer-events:none;user-select:none;filter:saturate(1.05)}
+.card:hover .card-img img{transform:scale(1.07);filter:saturate(1.2) brightness(1.03)}
+.card{transition:box-shadow .3s ease,transform .3s ease}
+.card:hover{box-shadow:0 10px 24px rgba(0,0,0,.08);transform:translateY(-3px)}
