@@ -1,7 +1,7 @@
 // ===== ALL BUSINESS DETAILS LIVE HERE =====
 // Representative (fictional) business used for the course project.
 window.SHOP = {
-  name: "Chahal Fruit Co.",
+  name: "Fresh Basket",
   area: "Noida",
   accent: "#2f6b3a",
   headline: "Fresh fruit from the mandi to your door, every morning.",
@@ -11,7 +11,7 @@ window.SHOP = {
   phone: "9416301755",
   whatsapp: "9416301755",
   aboutTitle: "Picked at the mandi at 5 am, on our counter by 7.",
-  about: "Chahal Fruit Co. is a neighbourhood fruit vendor. Every morning the fruit is bought fresh from the wholesale mandi, sorted by hand and sold the same day, so nothing sits for long.",
+  about: "Fresh Basket is a neighbourhood fruit vendor. Every morning the fruit is bought fresh from the wholesale mandi, sorted by hand and sold the same day, so nothing sits for long.",
   facts: ["Fresh stock every morning", "Same-day home delivery nearby", "Gift baskets made to order", "Cash, UPI and cards accepted"],
   items: [
     { cat: "Seasonal", name: "Kinnow (Punjab)", desc: "Juicy winter citrus", price: "₹60 / kg" },
