@@ -51,6 +51,7 @@
     const list = cat === "All" ? S.items : S.items.filter((i) => i.cat === cat);
     grid.innerHTML = list.map((i) => `
       <article class="card">
+        ${i.img ? `<div class="card-img"><img src="${i.img}" alt="${i.name}" loading="lazy" draggable="false"></div>` : ""}
         <span class="cat">${i.cat}</span>
         <h3>${i.name}</h3>
         ${i.desc ? `<p>${i.desc}</p>` : ""}
